@@ -1,15 +1,117 @@
 [
   {
-    "title": "From Ecuador to India: Katherine's journey as a TWU trainer",
-    "url": "https://www.thoughtworks.com/insights/blog/careers-at-thoughtworks/from-ecuador-to-india-katherines-journey-as-a-twu-trainer",
+    "title": "AI won't replace project managers, but it is reshaping how work gets done",
+    "url": "https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/",
+    "source": "rss",
+    "source_name": "Stack Overflow Blog"
+  },
+  {
+    "title": "When will the best model stop being the best?",
+    "url": "https://www.thoughtworks.com/insights/blog/generative-ai/when-will-the-best-model-stop-being-the-best-",
     "source": "rss",
     "source_name": "Thoughtworks"
   },
   {
-    "title": "Why git blame is not enough to trace a production bug",
-    "url": "https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/",
+    "title": "Your Java 8 app can keep getting patches. Do you need to upgrade yet?",
+    "url": "https://thenewstack.io/java-8-openjdk-support/",
+    "source": "rss",
+    "source_name": "The New Stack"
+  },
+  {
+    "title": "Making a Rust XML parser exactly as strict as the Java reference",
+    "url": "https://dev.to/revobill/making-a-rust-xml-parser-exactly-as-strict-as-the-java-reference-397",
+    "source": "devto",
+    "source_name": "DEV Community"
+  },
+  {
+    "title": "The Testing Skyscraper: A Modern Alternative to the Testing Pyramid",
+    "url": "https://automationpanda.com/2025/09/29/the-testing-skyscraper-a-modern-alternative-to-the-testing-pyramid/",
+    "source": "rss",
+    "source_name": "Automation Panda"
+  },
+  {
+    "title": "How Infometis simplifies Avaloq testing with a custom Tosca accelerator",
+    "url": "https://www.tricentis.com/blog/infometis-simplifies-avaloq-testing-with-tricentis-tosca",
+    "source": "html",
+    "source_name": "Tricentis"
+  },
+  {
+    "title": "We're testing new ad formats in Search and expanding our Direct Offers pilot",
+    "url": "https://blog.google/products/ads-commerce/google-marketing-live-search-ads/",
+    "source": "hn",
+    "source_name": "Hacker News"
+  },
+  {
+    "title": "An IC\u2019s guide to roadmap planning",
+    "url": "https://increment.com/planning/individual-contributors-guide-to-roadmap-planning/",
+    "source": "rss",
+    "source_name": "Increment"
+  },
+  {
+    "title": "Podcast: Do Functional Programming and Agents Play Well Together towards Improved Code Quality and Testing?",
+    "url": "https://www.infoq.com/podcasts/improved-code-quality-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Testing",
+    "source": "rss",
+    "source_name": "InfoQ"
+  },
+  {
+    "title": "Bliki: Generated Glossary",
+    "url": "https://martinfowler.com/bliki/GeneratedGlossary.html",
+    "source": "rss",
+    "source_name": "Martin Fowler"
+  },
+  {
+    "title": "Prefactoring: Clear the Way for Your New Feature",
+    "url": "http://testing.googleblog.com/2026/07/prefactoring-clear-way-for-your-new.html",
+    "source": "rss",
+    "source_name": "Google Testing Blog"
+  },
+  {
+    "title": "Escaping the \"large language molasses\" of the agentic web",
+    "url": "https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/",
     "source": "rss",
     "source_name": "Stack Overflow Blog"
+  },
+  {
+    "title": "A career without a script",
+    "url": "https://www.thoughtworks.com/insights/blog/careers-at-thoughtworks/a-career-without-a-script",
+    "source": "rss",
+    "source_name": "Thoughtworks"
+  },
+  {
+    "title": "A Google DeepMind engineer deleted 90% of his AI agent harness \u2014 and cut inference costs in half",
+    "url": "https://thenewstack.io/bash-only-agent-harness/",
+    "source": "rss",
+    "source_name": "The New Stack"
+  },
+  {
+    "title": "How to test password reset emails in automated tests",
+    "url": "https://dev.to/quickinbox/how-to-test-password-reset-emails-in-automated-tests-pf",
+    "source": "devto",
+    "source_name": "DEV Community"
+  },
+  {
+    "title": "BDD Gherkin Guidelines for AI Coding and Testing",
+    "url": "https://automationpanda.com/2026/04/27/bdd-gherkin-guidelines-for-ai-coding-and-testing/",
+    "source": "rss",
+    "source_name": "Automation Panda"
+  },
+  {
+    "title": "How Infosys pioneered Tosca Cloud to deliver zero-defect public sector releases",
+    "url": "https://www.tricentis.com/blog/infosys-tosca-cloud-adoption-partner-spotlight",
+    "source": "html",
+    "source_name": "Tricentis"
+  },
+  {
+    "title": "Pfizer is testing a pill that, if successful, could cure Covid-19",
+    "url": "https://montrealgazette.com/news/world/pfizer-is-testing-a-pill-that-if-successful-could-become-first-ever-home-cure-for-covid-19",
+    "source": "hn",
+    "source_name": "Hacker News"
+  },
+  {
+    "title": "Planning in the dark",
+    "url": "https://increment.com/planning/planning-for-product-market-fit/",
+    "source": "rss",
+    "source_name": "Increment"
   },
   {
     "title": "e2e: Runs Agent Test Steps through Your Own Claude Code or Codex Login over ACP",
@@ -24,22 +126,70 @@
     "source_name": "Martin Fowler"
   },
   {
-    "title": "Prioritizing Small Things",
-    "url": "https://automationpanda.com/2025/12/17/prioritizing-small-things/",
+    "title": "Choosing Values for Robust Tests",
+    "url": "http://testing.googleblog.com/2026/06/choosing-values-for-robust-tests.html",
+    "source": "rss",
+    "source_name": "Google Testing Blog"
+  },
+  {
+    "title": "The real economics of AI inference",
+    "url": "https://stackoverflow.blog/2026/12/08/the-real-economics-of-ai-inference/",
+    "source": "rss",
+    "source_name": "Stack Overflow Blog"
+  },
+  {
+    "title": "From XConf organizer to AI speaker: Shaping technology that matters",
+    "url": "https://www.thoughtworks.com/insights/blog/careers-at-thoughtworks/i-used-to-organize-xconf-then-i-took-the-stage-to-talk-about-ai",
+    "source": "rss",
+    "source_name": "Thoughtworks"
+  },
+  {
+    "title": "Slack is becoming a home for AI coding agents. With Kite, JetBrains wants in.",
+    "url": "https://thenewstack.io/jetbrains-kite-slack-agent/",
+    "source": "rss",
+    "source_name": "The New Stack"
+  },
+  {
+    "title": "Why Running AI Coding Agents Is Harder Than Calling an LLM",
+    "url": "https://dev.to/tohrusu/why-running-ai-coding-agents-is-harder-than-calling-an-llm-2484",
+    "source": "devto",
+    "source_name": "DEV Community"
+  },
+  {
+    "title": "Vibe coding while live streaming",
+    "url": "https://automationpanda.com/2025/08/20/vibe-coding-while-live-streaming/",
     "source": "rss",
     "source_name": "Automation Panda"
   },
   {
-    "title": "Closing AI-generated test gaps with qTest & SeaLights",
-    "url": "https://www.tricentis.com/blog/close-ai-generated-test-gaps-qtest-sealights",
+    "title": "Partner spotlight series: How Foulk Consulting transforms QA for energy and utilities with Tricentis",
+    "url": "https://www.tricentis.com/blog/foulk-consulting-tricentis-partner-spotlight",
     "source": "html",
     "source_name": "Tricentis"
   },
   {
-    "title": "How InfluxDB takes physical AI to the cloud \u2014 and into the future",
-    "url": "https://thenewstack.io/influxdata-ceo-evan-kaplan-interview/",
+    "title": "Waymo granted permit to begin testing in New York City",
+    "url": "https://www.cnbc.com/2025/08/22/waymo-permit-new-york-city-nyc-rides.html",
+    "source": "hn",
+    "source_name": "Hacker News"
+  },
+  {
+    "title": "A primer on product management for engineers",
+    "url": "https://increment.com/planning/product-management-for-engineers/",
     "source": "rss",
-    "source_name": "The New Stack"
+    "source_name": "Increment"
+  },
+  {
+    "title": "Article: Beyond Pass Rate: Scoring AI Test Automation on Reliability, Perception, and Intent",
+    "url": "https://www.infoq.com/articles/scoring-ai-test-automation/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Testing",
+    "source": "rss",
+    "source_name": "InfoQ"
+  },
+  {
+    "title": "Fragments: December  5",
+    "url": "https://martinfowler.com/fragments/2026-12-05.html",
+    "source": "rss",
+    "source_name": "Martin Fowler"
   },
   {
     "title": "Two-Way Doors: Don\u2019t Code Yourself into a Corner",
@@ -48,16 +198,40 @@
     "source_name": "Google Testing Blog"
   },
   {
-    "title": "Planning in the dark",
-    "url": "https://increment.com/planning/planning-for-product-market-fit/",
+    "title": "Why Most Tabletop Exercises Fail, and What an AI Version Has to Get Right",
+    "url": "https://stackoverflow.blog/2026/12/07/why-most-tabletop-exercises-fail-and-what-an-ai-version-has-to-get-right/",
     "source": "rss",
-    "source_name": "Increment"
+    "source_name": "Stack Overflow Blog"
   },
   {
-    "title": "Moving to Bazel Monorep",
-    "url": "https://dev.to/jpoehnelt/moving-to-bazel-monorep-1clk",
+    "title": "From Ecuador to India: Katherine's journey as a TWU trainer",
+    "url": "https://www.thoughtworks.com/insights/blog/careers-at-thoughtworks/from-ecuador-to-india-katherines-journey-as-a-twu-trainer",
+    "source": "rss",
+    "source_name": "Thoughtworks"
+  },
+  {
+    "title": "The same AI model used nearly 3x more tokens \u2014 and the model wasn\u2019t the reason",
+    "url": "https://thenewstack.io/minimax-harness-token-benchmark/",
+    "source": "rss",
+    "source_name": "The New Stack"
+  },
+  {
+    "title": "Smart Model Router for Self-Hosted LLMs: Hybrid Intent Classification, RBAC & Live VRAM Awareness",
+    "url": "https://dev.to/gde/smart-model-router-for-self-hosted-llms-hybrid-intent-classification-rbac-live-vram-awareness-2724",
     "source": "devto",
     "source_name": "DEV Community"
+  },
+  {
+    "title": "Prioritizing Small Things",
+    "url": "https://automationpanda.com/2025/12/17/prioritizing-small-things/",
+    "source": "rss",
+    "source_name": "Automation Panda"
+  },
+  {
+    "title": "How Narwal.ai delivers scalable, automated quality engineering with Tricentis",
+    "url": "https://www.tricentis.com/blog/partner-spotlight-narwal-ai-quality-engineering",
+    "source": "html",
+    "source_name": "Tricentis"
   },
   {
     "title": "YouTube is testing a more aggressive approach against ad blockers",
@@ -66,16 +240,10 @@
     "source_name": "Hacker News"
   },
   {
-    "title": "Judgment checkpoints: Using AI feedback to turn tacit knowledge into explicit knowledge",
-    "url": "https://www.thoughtworks.com/insights/articles/judgment-checkpoints",
+    "title": "Planning for momentum",
+    "url": "https://increment.com/planning/planning-for-momentum/",
     "source": "rss",
-    "source_name": "Thoughtworks"
-  },
-  {
-    "title": "Escaping the \"large language molasses\" of the agentic web",
-    "url": "https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/",
-    "source": "rss",
-    "source_name": "Stack Overflow Blog"
+    "source_name": "Increment"
   },
   {
     "title": "Getting Heard When Reporting Bugs to Make an Impact",
@@ -90,142 +258,34 @@
     "source_name": "Martin Fowler"
   },
   {
-    "title": "The Testing Skyscraper: A Modern Alternative to the Testing Pyramid",
-    "url": "https://automationpanda.com/2025/09/29/the-testing-skyscraper-a-modern-alternative-to-the-testing-pyramid/",
-    "source": "rss",
-    "source_name": "Automation Panda"
-  },
-  {
-    "title": "How Infosys pioneered Tosca Cloud to deliver zero-defect public sector releases",
-    "url": "https://www.tricentis.com/blog/infosys-tosca-cloud-adoption-partner-spotlight",
-    "source": "html",
-    "source_name": "Tricentis"
-  },
-  {
-    "title": "Which AI agent tasks need a GPU? Google Cloud and Arm make the case for Axion CPUs",
-    "url": "https://thenewstack.io/google-axion-cpu-agents/",
-    "source": "rss",
-    "source_name": "The New Stack"
-  },
-  {
     "title": "Code Review Responses: Add Context When It Counts",
     "url": "http://testing.googleblog.com/2026/05/code-review-responses-add-context-when.html",
     "source": "rss",
     "source_name": "Google Testing Blog"
   },
   {
-    "title": "An IC\u2019s guide to roadmap planning",
-    "url": "https://increment.com/planning/individual-contributors-guide-to-roadmap-planning/",
-    "source": "rss",
-    "source_name": "Increment"
-  },
-  {
-    "title": "Read the generated HTML before you ship a page",
-    "url": "https://dev.to/matteo_dosi_365b0feea03c0/read-the-generated-html-before-you-ship-a-page-34b7",
-    "source": "devto",
-    "source_name": "DEV Community"
-  },
-  {
-    "title": "Blender is testing PeerTube after YouTube blocks their videos worldwide",
-    "url": "https://www.blender.org/media-exposure/youtube-blocks-blender-videos-worldwide/",
-    "source": "hn",
-    "source_name": "Hacker News"
-  },
-  {
-    "title": "Human-in-the-loop is not enough: Securing AI-native systems",
-    "url": "https://www.thoughtworks.com/insights/blog/technology-strategy/human-in-the-loop-is-not-enough-securing-ai-native-systems",
-    "source": "rss",
-    "source_name": "Thoughtworks"
-  },
-  {
-    "title": "Why Most Tabletop Exercises Fail, and What an AI Version Has to Get Right",
-    "url": "https://stackoverflow.blog/2026/12/07/why-most-tabletop-exercises-fail-and-what-an-ai-version-has-to-get-right/",
+    "title": "Why git blame is not enough to trace a production bug",
+    "url": "https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/",
     "source": "rss",
     "source_name": "Stack Overflow Blog"
   },
   {
-    "title": "Podcast: Do Functional Programming and Agents Play Well Together towards Improved Code Quality and Testing?",
-    "url": "https://www.infoq.com/podcasts/improved-code-quality-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Testing",
+    "title": "Judgment checkpoints: Using AI feedback to turn tacit knowledge into explicit knowledge",
+    "url": "https://www.thoughtworks.com/insights/articles/judgment-checkpoints",
     "source": "rss",
-    "source_name": "InfoQ"
+    "source_name": "Thoughtworks"
   },
   {
-    "title": "Fragments: December  5",
-    "url": "https://martinfowler.com/fragments/2026-12-05.html",
-    "source": "rss",
-    "source_name": "Martin Fowler"
-  },
-  {
-    "title": "Vibe coding while live streaming",
-    "url": "https://automationpanda.com/2025/08/20/vibe-coding-while-live-streaming/",
-    "source": "rss",
-    "source_name": "Automation Panda"
-  },
-  {
-    "title": "AI in QA: What leading quality experts want every team to know",
-    "url": "https://www.tricentis.com/blog/ai-in-qa-decision-intelligence",
-    "source": "html",
-    "source_name": "Tricentis"
-  },
-  {
-    "title": "This $3 billion AI startup scaled to 200 employees without a single product manager",
-    "url": "https://thenewstack.io/serval-no-product-managers/",
+    "title": "How Shopify fit a multiplayer 3D game into a 20 MB browser download",
+    "url": "https://thenewstack.io/shopify-webgpu-skateboarding-game/",
     "source": "rss",
     "source_name": "The New Stack"
   },
   {
-    "title": "Prefactoring: Clear the Way for Your New Feature",
-    "url": "http://testing.googleblog.com/2026/07/prefactoring-clear-way-for-your-new.html",
-    "source": "rss",
-    "source_name": "Google Testing Blog"
-  },
-  {
-    "title": "Planning for momentum",
-    "url": "https://increment.com/planning/planning-for-momentum/",
-    "source": "rss",
-    "source_name": "Increment"
-  },
-  {
-    "title": "The conversation is the attack surface. At re:Invent it was the feature.",
-    "url": "https://dev.to/trcollinson/the-conversation-is-the-attack-surface-at-reinvent-it-was-the-feature-2ggd",
+    "title": "Join the Presage SmartSpectra SDK Challenge: Round Two! $3,000 in Prizes Across 10 Winners",
+    "url": "https://dev.to/devteam/join-the-presage-smartspectra-sdk-challenge-round-two-3000-in-prizes-across-10-winners-196j",
     "source": "devto",
     "source_name": "DEV Community"
-  },
-  {
-    "title": "We\u2019re working on 1M Covid-19 testing capacity per day",
-    "url": "https://www.billiontoone.com/covid-19",
-    "source": "hn",
-    "source_name": "Hacker News"
-  },
-  {
-    "title": "A career without a script",
-    "url": "https://www.thoughtworks.com/insights/blog/careers-at-thoughtworks/a-career-without-a-script",
-    "source": "rss",
-    "source_name": "Thoughtworks"
-  },
-  {
-    "title": "AI won't replace project managers, but it is reshaping how work gets done",
-    "url": "https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/",
-    "source": "rss",
-    "source_name": "Stack Overflow Blog"
-  },
-  {
-    "title": "Article: Beyond Pass Rate: Scoring AI Test Automation on Reliability, Perception, and Intent",
-    "url": "https://www.infoq.com/articles/scoring-ai-test-automation/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Testing",
-    "source": "rss",
-    "source_name": "InfoQ"
-  },
-  {
-    "title": "Bliki: Generated Glossary",
-    "url": "https://martinfowler.com/bliki/GeneratedGlossary.html",
-    "source": "rss",
-    "source_name": "Martin Fowler"
-  },
-  {
-    "title": "BDD Gherkin Guidelines for AI Coding and Testing",
-    "url": "https://automationpanda.com/2026/04/27/bdd-gherkin-guidelines-for-ai-coding-and-testing/",
-    "source": "rss",
-    "source_name": "Automation Panda"
   },
   {
     "title": "Partner spotlight series: How Cognizant accelerates enterprise performance engineering with Tricentis NeoLoad",
@@ -234,10 +294,10 @@
     "source_name": "Tricentis"
   },
   {
-    "title": "The container is dying, says Vercel\u2019s CTO. Blame the flood of AI-found CVEs.",
-    "url": "https://thenewstack.io/the-container-is-dying-says-vercels-cto-blame-the-flood-of-ai-found-cves/",
-    "source": "rss",
-    "source_name": "The New Stack"
+    "title": "We\u2019re working on 1M Covid-19 testing capacity per day",
+    "url": "https://www.billiontoone.com/covid-19",
+    "source": "hn",
+    "source_name": "Hacker News"
   },
   {
     "title": "Construct with Collaborators, Call with Work",
@@ -246,34 +306,10 @@
     "source_name": "Google Testing Blog"
   },
   {
-    "title": "A primer on product management for engineers",
-    "url": "https://increment.com/planning/product-management-for-engineers/",
-    "source": "rss",
-    "source_name": "Increment"
-  },
-  {
-    "title": "Self-Hosting Supabase in Docker (12 Containers): Measured Idle RAM & Trimming 1.1GB Logflare Overhead",
-    "url": "https://dev.to/roy_huang_deploy/self-hosting-supabase-in-docker-12-containers-measured-idle-ram-trimming-11gb-logflare-h77",
+    "title": "Everyone builds a supervisor to replace dead hosts. Nobody asks who replaces the supervisor.",
+    "url": "https://dev.to/andy_white_e5f5d48052c6ab/everyone-builds-a-supervisor-to-replace-dead-hosts-nobody-asks-who-replaces-the-supervisor-466o",
     "source": "devto",
     "source_name": "DEV Community"
-  },
-  {
-    "title": "Pfizer is testing a pill that, if successful, could cure Covid-19",
-    "url": "https://montrealgazette.com/news/world/pfizer-is-testing-a-pill-that-if-successful-could-become-first-ever-home-cure-for-covid-19",
-    "source": "hn",
-    "source_name": "Hacker News"
-  },
-  {
-    "title": "From XConf organizer to AI speaker: Shaping technology that matters",
-    "url": "https://www.thoughtworks.com/insights/blog/careers-at-thoughtworks/i-used-to-organize-xconf-then-i-took-the-stage-to-talk-about-ai",
-    "source": "rss",
-    "source_name": "Thoughtworks"
-  },
-  {
-    "title": "The real economics of AI inference",
-    "url": "https://stackoverflow.blog/2026/12/08/the-real-economics-of-ai-inference/",
-    "source": "rss",
-    "source_name": "Stack Overflow Blog"
   },
   {
     "title": "From green checkmarks to real confidence: How qTest and SeaLights close the modern quality gap",
@@ -282,64 +318,16 @@
     "source_name": "Tricentis"
   },
   {
-    "title": "Ringleader helps you safely wrangle your AI agents from your smartphone",
-    "url": "https://thenewstack.io/ringleader-ai-agent-workstations/",
-    "source": "rss",
-    "source_name": "The New Stack"
-  },
-  {
-    "title": "Choosing Values for Robust Tests",
-    "url": "http://testing.googleblog.com/2026/06/choosing-values-for-robust-tests.html",
-    "source": "rss",
-    "source_name": "Google Testing Blog"
-  },
-  {
-    "title": "Laravel Released Its Rust Framework. Here's What I'd Move Off PHP",
-    "url": "https://dev.to/harundotdev/laravel-released-its-rust-framework-heres-what-id-move-off-php-3fn8",
-    "source": "devto",
-    "source_name": "DEV Community"
-  },
-  {
-    "title": "Apple testing new App Store design that blurs the line between ads and results",
-    "url": "https://9to5mac.com/2026/01/16/iphone-apple-app-store-search-results-ads-new-design/",
-    "source": "hn",
-    "source_name": "Hacker News"
-  },
-  {
-    "title": "Partner spotlight series: How Infometis simplifies Avaloq testing with a custom Tosca accelerator",
-    "url": "https://www.tricentis.com/blog/infometis-simplifies-avaloq-testing-with-tricentis-tosca",
-    "source": "html",
-    "source_name": "Tricentis"
-  },
-  {
-    "title": "The Third Cup: 30 Seconds to Write, 3 Hours to Debug",
-    "url": "https://dev.to/thethirdcup/the-third-cup-30-seconds-to-write-3-hours-to-debug-32om",
-    "source": "devto",
-    "source_name": "DEV Community"
-  },
-  {
     "title": "Facebook Messenger begins testing end-to-end encryption using Signal Protocol",
     "url": "https://whispersystems.org/blog/facebook-messenger/",
     "source": "hn",
     "source_name": "Hacker News"
   },
   {
-    "title": "How Narwal.ai delivers scalable, automated quality engineering with Tricentis",
-    "url": "https://www.tricentis.com/blog/partner-spotlight-narwal-ai-quality-engineering",
-    "source": "html",
-    "source_name": "Tricentis"
-  },
-  {
-    "title": "Amazon Ergo Review: Fast, Open and Cheap for Coding Agents",
-    "url": "https://dev.to/aws-builders/amazon-ergo-review-fast-open-and-cheap-for-coding-agents-462p",
+    "title": "A read-only label is a promise. Here is how to test whether it was kept.",
+    "url": "https://dev.to/mspro3210/a-read-only-label-is-a-promise-here-is-how-to-test-whether-it-was-kept-40o2",
     "source": "devto",
     "source_name": "DEV Community"
-  },
-  {
-    "title": "Waymo now testing its self-driving cars on public roads with no one at the wheel",
-    "url": "https://techcrunch.com/2017/11/07/waymo-now-testing-its-self-driving-cars-on-public-roads-with-no-one-at-the-wheel/",
-    "source": "hn",
-    "source_name": "Hacker News"
   },
   {
     "title": "Why testing Oracle Fusion Agentic Applications is different \u2014 and how QA teams can adapt",
@@ -348,8 +336,68 @@
     "source_name": "Tricentis"
   },
   {
-    "title": "When Fit-on-Train Is Not Enough: A Group Boundary Audit",
-    "url": "https://dev.to/aiio_6471/when-fit-on-train-is-not-enough-a-group-boundary-audit-d47",
+    "title": "Testing Benford's Law",
+    "url": "http://testingbenfordslaw.com",
+    "source": "hn",
+    "source_name": "Hacker News"
+  },
+  {
+    "title": "When one switching fabric serves many independent workloads",
+    "url": "https://dev.to/jjozzietech/when-one-switching-fabric-serves-many-independent-workloads-4mc1",
+    "source": "devto",
+    "source_name": "DEV Community"
+  },
+  {
+    "title": "Partner spotlight series: How Sogeti and Tricentis deliver business assurance for manufacturing SAP transformations",
+    "url": "https://www.tricentis.com/blog/sogeti-tricentis-partner-spotlight",
+    "source": "html",
+    "source_name": "Tricentis"
+  },
+  {
+    "title": "20 lines of code that beat A/B testing every time",
+    "url": "http://stevehanov.ca/blog/index.php?id=132",
+    "source": "hn",
+    "source_name": "Hacker News"
+  },
+  {
+    "title": "518 MCP Servers Are Already Dead \u2014 Most Quit Within 90 Days. Autopsy of a One-Year-Old Ecosystem",
+    "url": "https://dev.to/serverdex/518-mcp-servers-are-already-dead-most-quit-within-90-days-autopsy-of-a-one-year-old-ecosystem-eh6",
+    "source": "devto",
+    "source_name": "DEV Community"
+  },
+  {
+    "title": "Closing AI-generated test gaps with qTest & SeaLights",
+    "url": "https://www.tricentis.com/blog/close-ai-generated-test-gaps-qtest-sealights",
+    "source": "html",
+    "source_name": "Tricentis"
+  },
+  {
+    "title": "Apple testing new App Store design that blurs the line between ads and results",
+    "url": "https://9to5mac.com/2026/01/16/iphone-apple-app-store-search-results-ads-new-design/",
+    "source": "hn",
+    "source_name": "Hacker News"
+  },
+  {
+    "title": "Writing a fuzz oracle as the specification, not a copy of the code",
+    "url": "https://dev.to/puritanic/writing-a-fuzz-oracle-as-the-specification-not-a-copy-of-the-code-2on",
+    "source": "devto",
+    "source_name": "DEV Community"
+  },
+  {
+    "title": "AI in QA: What leading quality experts want every team to know",
+    "url": "https://www.tricentis.com/blog/ai-in-qa-decision-intelligence",
+    "source": "html",
+    "source_name": "Tricentis"
+  },
+  {
+    "title": "One of the Biggest At-Home DNA Testing Companies Is Working with the FBI",
+    "url": "https://www.buzzfeednews.com/article/salvadorhernandez/family-tree-dna-fbi-investigative-genealogy-privacy",
+    "source": "hn",
+    "source_name": "Hacker News"
+  },
+  {
+    "title": "React 19 use(): Why 103 Fetch Requests Never Left Suspense",
+    "url": "https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1",
     "source": "devto",
     "source_name": "DEV Community"
   },
@@ -360,14 +408,32 @@
     "source_name": "Hacker News"
   },
   {
-    "title": "Partner spotlight series: How Foulk Consulting transforms QA for energy and utilities with Tricentis",
-    "url": "https://www.tricentis.com/blog/foulk-consulting-tricentis-partner-spotlight",
-    "source": "html",
-    "source_name": "Tricentis"
+    "title": "AWS on My Laptop: A Hands-On Look at the New AWS Emulator",
+    "url": "https://dev.to/scott_peterson/aws-on-my-laptop-a-hands-on-look-at-the-new-aws-emulator-4851",
+    "source": "devto",
+    "source_name": "DEV Community"
   },
   {
-    "title": "Run Waza evals through Harbor, then bring the evidence back",
-    "url": "https://dev.to/spboyer/run-waza-evals-through-harbor-then-bring-the-evidence-back-2bl0",
+    "title": "Blender is testing PeerTube after YouTube blocks their videos worldwide",
+    "url": "https://www.blender.org/media-exposure/youtube-blocks-blender-videos-worldwide/",
+    "source": "hn",
+    "source_name": "Hacker News"
+  },
+  {
+    "title": "Agent autonomy is earned with evidence: what I brought back from AWS re:Invent 2026",
+    "url": "https://dev.to/_firelinks/agent-autonomy-is-earned-with-evidence-what-i-brought-back-from-aws-reinvent-2026-3658",
+    "source": "devto",
+    "source_name": "DEV Community"
+  },
+  {
+    "title": "Waymo now testing its self-driving cars on public roads with no one at the wheel",
+    "url": "https://techcrunch.com/2017/11/07/waymo-now-testing-its-self-driving-cars-on-public-roads-with-no-one-at-the-wheel/",
+    "source": "hn",
+    "source_name": "Hacker News"
+  },
+  {
+    "title": "[AI in Practice] Optimizing linebot-namecard-go with pstack: /correct, TLA+ & verify to Prevent Bugs\u20142 Concurrency Bugs Caught",
+    "url": "https://dev.to/evanlin/ai-in-practice-optimizing-linebot-namecard-go-with-pstack-correct-tla-verify-to-prevent-53gb",
     "source": "devto",
     "source_name": "DEV Community"
   },
@@ -378,70 +444,52 @@
     "source_name": "Hacker News"
   },
   {
-    "title": "Partner spotlight series: How Sogeti and Tricentis deliver business assurance for manufacturing SAP transformations",
-    "url": "https://www.tricentis.com/blog/sogeti-tricentis-partner-spotlight",
-    "source": "html",
-    "source_name": "Tricentis"
-  },
-  {
-    "title": "Nano Banana 3: What Changed? What's New?",
-    "url": "https://dev.to/gde/nano-banana-3-what-changed-whats-new-1le8",
+    "title": "Your Agent Doesn't Need More Evidence. It Needs to Be Told Where It Is.",
+    "url": "https://dev.to/aheadkit/your-agent-doesnt-need-more-evidence-it-needs-to-be-told-where-it-is-2ln1",
     "source": "devto",
     "source_name": "DEV Community"
   },
   {
-    "title": "Waymo granted permit to begin testing in New York City",
-    "url": "https://www.cnbc.com/2025/08/22/waymo-permit-new-york-city-nyc-rides.html",
-    "source": "hn",
-    "source_name": "Hacker News"
-  },
-  {
-    "title": "A parameter can have gradients\u2014and still never update",
-    "url": "https://dev.to/tongping_teyon/a-parameter-can-have-gradients-and-still-never-update-46el",
+    "title": "The Long Watch: Building an Infrastructure Observatory on a 2009 MacBook Air",
+    "url": "https://dev.to/ptzivras/the-long-watch-building-an-infrastructure-observatory-on-a-2009-macbook-air-4ceh",
     "source": "devto",
     "source_name": "DEV Community"
   },
   {
-    "title": "We're testing new ad formats in Search and expanding our Direct Offers pilot",
-    "url": "https://blog.google/products/ads-commerce/google-marketing-live-search-ads/",
-    "source": "hn",
-    "source_name": "Hacker News"
-  },
-  {
-    "title": "What a DigitalOcean Droplet's shutdown action actually does",
-    "url": "https://dev.to/alexgeorgiev17/what-a-digitalocean-droplets-shutdown-action-actually-does-1e00",
+    "title": "AI Coding Agents in Production Codebases: Failure Modes and Guardrails for Senior Engineers",
+    "url": "https://dev.to/devrim_ozcay_77596289f06b/ai-coding-agents-in-production-codebases-failure-modes-and-guardrails-for-senior-engineers-44bl",
     "source": "devto",
     "source_name": "DEV Community"
   },
   {
-    "title": "20 lines of code that beat A/B testing every time",
-    "url": "http://stevehanov.ca/blog/index.php?id=132",
-    "source": "hn",
-    "source_name": "Hacker News"
-  },
-  {
-    "title": "Your agent passed every check \u2014 because your checks never ran",
-    "url": "https://dev.to/tokenlat/your-agent-passed-every-check-because-your-checks-never-ran-3pi9",
+    "title": "Write Human Feedback to an MLflow Trace from TypeScript and Read It Back",
+    "url": "https://dev.to/gde/write-human-feedback-to-an-mlflow-trace-from-typescript-and-read-it-back-4696",
     "source": "devto",
     "source_name": "DEV Community"
   },
   {
-    "title": "Testing Benford's Law",
-    "url": "http://testingbenfordslaw.com",
-    "source": "hn",
-    "source_name": "Hacker News"
-  },
-  {
-    "title": "One WebMCP Test Made Two Tool Calls. What Should the Report Count?",
-    "url": "https://dev.to/gde/one-webmcp-test-made-two-tool-calls-what-should-the-report-count-4mga",
+    "title": "Last week, proposals from my two local 4B models earned their first commits \u2014 gated by hidden tests they never saw",
+    "url": "https://dev.to/cristian_gormaz/last-week-proposals-from-my-two-local-4b-models-earned-their-first-commits-gated-by-hidden-tests-5fko",
     "source": "devto",
     "source_name": "DEV Community"
   },
   {
-    "title": "One of the Biggest At-Home DNA Testing Companies Is Working with the FBI",
-    "url": "https://www.buzzfeednews.com/article/salvadorhernandez/family-tree-dna-fbi-investigative-genealogy-privacy",
-    "source": "hn",
-    "source_name": "Hacker News"
+    "title": "$6 for influencer mimicry",
+    "url": "https://dev.to/thethirdcup/6-for-influencer-mimicry-5c63",
+    "source": "devto",
+    "source_name": "DEV Community"
+  },
+  {
+    "title": "Why my developer agent never runs tests, and the rules that keep it on task",
+    "url": "https://dev.to/shubham399/why-my-developer-agent-never-runs-tests-and-the-rules-that-keep-it-on-task-4odg",
+    "source": "devto",
+    "source_name": "DEV Community"
+  },
+  {
+    "title": "Arithmetic that must be right to the cent: reimplementing XPath numbers in Rust",
+    "url": "https://dev.to/revobill/arithmetic-that-must-be-right-to-the-cent-reimplementing-xpath-numbers-in-rust-4cd3",
+    "source": "devto",
+    "source_name": "DEV Community"
   },
   {
     "title": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
@@ -450,68 +498,44 @@
     "source_name": "DEV Community"
   },
   {
-    "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
-    "url": "https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
+    "title": "Ten things I got wrong building five scientific tools",
+    "url": "https://dev.to/beicidev/ten-things-i-got-wrong-building-five-scientific-tools-53fp",
     "source": "devto",
     "source_name": "DEV Community"
   },
   {
-    "title": "How Often Do MCP Servers Change Their Tools? What November 2026 Data Shows",
-    "url": "https://dev.to/giladg/how-often-do-mcp-servers-change-their-tools-what-november-2026-data-shows-2148",
+    "title": "Join the Sentry Agent Tracing Challenge: $3,000 in Prizes Across Three Winners",
+    "url": "https://dev.to/devteam/join-the-sentry-agent-tracing-challenge-3000-in-prizes-across-three-winners-45a4",
     "source": "devto",
     "source_name": "DEV Community"
   },
   {
-    "title": "Linux kernel CVE-2026-143532: who can hijack a TCP port, and how to fix it",
-    "url": "https://dev.to/axrisi/linux-kernel-cve-2026-143532-who-can-hijack-a-tcp-port-and-how-to-fix-it-55k9",
+    "title": "I blamed my ISP for a slow site. 40% of my Cloudflare cache misses were stalling.",
+    "url": "https://dev.to/rajan_nishad/i-blamed-my-isp-for-a-slow-site-40-of-my-cloudflare-cache-misses-were-stalling-5ah0",
     "source": "devto",
     "source_name": "DEV Community"
   },
   {
-    "title": "Let Local Models Do the Heavy Lifting, Keep Claude for the Thinking: 70 Measured Sessions",
-    "url": "https://dev.to/jeethendra_kumar_d59245b5/let-local-models-do-the-heavy-lifting-keep-claude-for-the-thinking-70-measured-sessions-578h",
+    "title": "The Post-Quantum Origin Gap: How to Enable PQC TLS (X25519MLKEM768) on OpenSSL, Nginx, and Caddy",
+    "url": "https://dev.to/mmontuori/the-post-quantum-origin-gap-how-to-enable-pqc-tls-x25519mlkem768-on-openssl-nginx-and-caddy-1j6m",
     "source": "devto",
     "source_name": "DEV Community"
   },
   {
-    "title": "Who Tests the Tests? Building an Open Source Test Quality Analyzer",
-    "url": "https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4",
+    "title": "I re-read 12,083 MCP servers. 21.3% no longer served the same tools",
+    "url": "https://dev.to/vsynary/i-re-read-21525-mcp-servers-356-no-longer-served-the-same-tools-ami",
     "source": "devto",
     "source_name": "DEV Community"
   },
   {
-    "title": "Backups that survive the rack: failure domains in practice",
-    "url": "https://dev.to/tomipnh/backups-that-survive-the-rack-failure-domains-in-practice-21c2",
+    "title": "Where Terraform state ends on Amazon Bedrock AgentCore V1 and V2",
+    "url": "https://dev.to/aws-builders/where-terraform-state-ends-on-amazon-bedrock-agentcore-v1-and-v2-2h0f",
     "source": "devto",
     "source_name": "DEV Community"
   },
   {
-    "title": "What's the One Thing You Never Let AI Touch in Your Codebase?",
-    "url": "https://dev.to/harsh2644/whats-the-one-thing-you-never-let-ai-touch-in-your-codebase-ken",
-    "source": "devto",
-    "source_name": "DEV Community"
-  },
-  {
-    "title": "What would an agent's PR need to show before you'd merge it without reading every line?",
-    "url": "https://dev.to/remycalder/what-would-an-agents-pr-need-to-show-before-youd-merge-it-without-reading-every-line-3c6e",
-    "source": "devto",
-    "source_name": "DEV Community"
-  },
-  {
-    "title": "Agent Infrastructure Is Relearning Workflow Engines. The Hard Way.",
-    "url": "https://dev.to/debashish_ghosal/agent-infrastructure-is-relearning-workflow-engines-the-hard-way-1hge",
-    "source": "devto",
-    "source_name": "DEV Community"
-  },
-  {
-    "title": "Nano Banana is back, with everything you asked for and even more!",
-    "url": "https://dev.to/googleai/nano-banana-is-back-with-everything-you-asked-for-and-even-more-3d6l",
-    "source": "devto",
-    "source_name": "DEV Community"
-  },
-  {
-    "title": "How to stop AI agents from weakening tests",
-    "url": "https://dev.to/geokos/how-to-stop-ai-agents-from-weakening-tests-1ohd",
+    "title": "What Actually Determines AI Agent Runtime",
+    "url": "https://dev.to/dannwaneri/what-actually-determines-ai-agent-runtime-2nl8",
     "source": "devto",
     "source_name": "DEV Community"
   }
